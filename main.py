@@ -176,8 +176,10 @@ with tab_whatif:
     with b2:
         if st.button("Auto-Update stoppen"):
             st.session_state["whatif_active"] = False
+            
+
         
-    if st.session_state["whatif_active"]:
+    if st.session_state.get("whatif_active", False):
         if (min_val is not None) and (max_val is not None) and (max_val <= min_val):
             st.warning("Max muss größer als Min sein.")
         else:
