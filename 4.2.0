@@ -1,0 +1,22 @@
+Collecting nbformat
+  Using cached nbformat-5.10.4-py3-none-any.whl (78 kB)
+Requirement already satisfied: traitlets>=5.1 in c:\users\olexa\onedrive\dokumente\python_grundlagen\tag_1\.venv\lib\site-packages (from nbformat) (5.14.3)
+Collecting jsonschema>=2.6
+  Using cached jsonschema-4.25.1-py3-none-any.whl (90 kB)
+Requirement already satisfied: jupyter-core!=5.0.*,>=4.12 in c:\users\olexa\onedrive\dokumente\python_grundlagen\tag_1\.venv\lib\site-packages (from nbformat) (5.8.1)
+Collecting fastjsonschema>=2.15
+  Using cached fastjsonschema-2.21.2-py3-none-any.whl (24 kB)
+Collecting rpds-py>=0.7.1
+  Downloading rpds_py-0.27.1-cp310-cp310-win_amd64.whl (228 kB)
+     -------------------------------------- 228.4/228.4 KB 3.5 MB/s eta 0:00:00
+Collecting referencing>=0.28.4
+  Using cached referencing-0.36.2-py3-none-any.whl (26 kB)
+Collecting jsonschema-specifications>=2023.03.6
+  Using cached jsonschema_specifications-2025.4.1-py3-none-any.whl (18 kB)
+Collecting attrs>=22.2.0
+  Using cached attrs-25.3.0-py3-none-any.whl (63 kB)
+Requirement already satisfied: platformdirs>=2.5 in c:\users\olexa\onedrive\dokumente\python_grundlagen\tag_1\.venv\lib\site-packages (from jupyter-core!=5.0.*,>=4.12->nbformat) (4.3.8)
+Requirement already satisfied: pywin32>=300 in c:\users\olexa\onedrive\dokumente\python_grundlagen\tag_1\.venv\lib\site-packages (from jupyter-core!=5.0.*,>=4.12->nbformat) (311)
+Requirement already satisfied: typing-extensions>=4.4.0 in c:\users\olexa\onedrive\dokumente\python_grundlagen\tag_1\.venv\lib\site-packages (from referencing>=0.28.4->jsonschema>=2.6->nbformat) (4.14.1)
+Installing collected packages: fastjsonschema, rpds-py, attrs, referencing, jsonschema-specifications, jsonschema, nbformat
+Successfully installed attrs-25.3.0 fastjsonschema-2.21.2 jsonschema-4.25.1 jsonschema-specifications-2025.4.1 nbformat-5.10.4 referencing-0.36.2 rpds-py-0.27.1
